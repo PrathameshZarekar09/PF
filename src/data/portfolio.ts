@@ -322,7 +322,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     accentFrom: '#22d3ee',
     accentTo: '#a855f7',
     githubUrl: null,
-    demoUrl: null,
+    demoUrl: 'https://prathameshzarekar09.github.io/QuantumPhysicXR-Site/',
   },
   {
     id: 'double-slit-virtual-lab',
